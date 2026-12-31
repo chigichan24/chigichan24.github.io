@@ -42,7 +42,8 @@ export function Presentations() {
     {
       imageUrl: "/presentations/kotlinleeds2026.jpg",
       titleKey: "about.presentation.kotlinleeds2026.title",
-      contentUrlKey: "about.presentation.kotlinleeds2026.speakerdeck"
+      contentUrlKey: "about.presentation.kotlinleeds2026.speakerdeck",
+      youtubeUrlKey: "about.presentation.kotlinleeds2026.youtube"
     },
     {
       imageUrl: "/presentations/droidkaigi2026_session.jpg",
